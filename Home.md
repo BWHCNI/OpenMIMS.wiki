@@ -18,9 +18,9 @@ extracted, analyzed and tabulated for single images or entire stacks.
 
 [OpenMIMS Manual](/wiki/index.php/OpenMIMS_Manual "OpenMIMS Manual")
 
-[unu Commands](/wiki/index.php/Unu_Commands "Unu Commands")
+[unu Commands](./unu-Commands)
 
-[NRRD Mosaics](/wiki/index.php/NRRD_Mosaics "NRRD Mosaics")
+[NRRD Mosaics](./NRRD-Mosaics)
 
 [Nrrd File Format](/wiki/index.php/Nrrd_File_Format "Nrrd File Format")
 
