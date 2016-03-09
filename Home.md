@@ -14,16 +14,16 @@ Hue-Saturation-Intensity (HSI) maps of any combination of isotopes can
 be displayed and data from any number of Regions of Interest (ROIs)
 extracted, analyzed and tabulated for single images or entire stacks.
 
-[Installation](/wiki/index.php/Installation "Installation")
+[Installation](./Installation)
 
-[OpenMIMS Manual](/wiki/index.php/OpenMIMS_Manual "OpenMIMS Manual")
+[OpenMIMS Manual](./Manual)
 
 [unu Commands](./unu-Commands)
 
-[NRRD Mosaics](./NRRD-Mosaics)
+nrrd Mosaics](./nrrd-Mosaics)
 
-[Nrrd File Format](/wiki/index.php/Nrrd_File_Format "Nrrd File Format")
+[nrrd File Format](./nrrd-Format)
 
-[Sample Data](/wiki/index.php/Sample_Data "Sample Data")
+[Sample Data](./Sample-Data)
 
 [Main NRIMS Website](http://nrims.harvard.edu)
