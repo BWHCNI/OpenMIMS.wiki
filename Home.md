@@ -20,7 +20,7 @@ extracted, analyzed and tabulated for single images or entire stacks.
 
 [unu Commands](./unu-Commands)
 
-nrrd Mosaics](./nrrd-Mosaics)
+[nrrd Mosaics](./nrrd-Mosaics)
 
 [nrrd File Format](./nrrd-Format)
 
