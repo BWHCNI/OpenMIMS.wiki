@@ -1,17 +1,11 @@
 NRRD Mosaics
 ============
 
-Large mosaic images can be constructed from many smaller images captured
-by the Cameca NanoSIMS 50 prototype & 50L mass spectrometers. The
-individual images that make up the mosaic can either be acquired
-manually or as part of a chain analysis. Once a mosaic image has been
-constructed, it can be opened with the
-[OpenMIMS](/wiki/index.php/OpenMIMS_Manual "OpenMIMS Manual") plugin and
-processed just like any other image.
+Large mosaic images can be constructed from many smaller images captured by the Cameca NanoSIMS 50 prototype & 50L mass spectrometers. The individual images that make up the mosaic can either be acquired manually or as part of a chain analysis. Once a mosaic image has been constructed, it can be opened with OpenMIMS and processed just like any other image.
 
-
+![Mosaic image.](/nrims/home3/cpoczatek/NetBeansProjects/OpenMIMS.wiki/images/Mosaic_m27_m26_hsi_whitelines.png  "Mosaic image.")
 [![Mosaic
-image.](/wiki/images/0/02/Mosaic_m27_m26_hsi_whitelines.png)](/wiki/index.php/File:Mosaic_m27_m26_hsi_whitelines.png)
+image.](images/Mosaic_m27_m26_hsi_whitelines.png)](images/Mosaic_m27_m26_hsi_whitelines.png)
 
 An example of a mosaic image. (White lines have been added for
 illustrative purposes only)
