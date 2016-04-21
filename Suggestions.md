@@ -1,6 +1,9 @@
 Suggestions
 ===========
 
+**These are suggestions for this wiki**
+
+
 Stack editing:
 
 -   Do we need a section on autotracking?
