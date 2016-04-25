@@ -57,7 +57,7 @@ Construction
 
 Step 1: Convert *.im* files to *.nrrd* files.
 
-In order to construct mosaic images, the first thing that need to be done is to convert the image files from the *.im* format to *.nrrd*^[[1]](#cite_note-1)^ format. This can be done in a batch job by the OpenMIMS plugin. Go to Utilies \>\> "Batch convert to NRRD" and select the images to convert. It is generally advisable to set the converter to auto track on the files by selecting the "Auto track" check box and typing in the number mass to track on. Generally the mass with the highest counts is the best mass to track against. Auto tracking is not required but will generally produce high quality images.
+In order to construct mosaic images, the first thing that need to be done is to convert the image files from the *.im* format to *.nrrd [format](http://teem.sourceforge.net/nrrd). This can be done in a batch job by the OpenMIMS plugin. Go to Utilies \>\> "Batch convert to NRRD" and select the images to convert. It is generally advisable to set the converter to auto track on the files by selecting the "Auto track" check box and typing in the number mass to track on. Generally the mass with the highest counts is the best mass to track against. Auto tracking is not required but will generally produce high quality images.
 
 Once all the *.nrrd* files have been generated, the next step is to construct the mosaic using the mosaic\_nrrd script. The next section provides instructions and example on how to do this.
 
@@ -110,8 +110,3 @@ The following example will consrtuct a single plane mosaic image with filename *
 ~~~~
 >> mosaic_nrrd -t grid -l layout_file.txt -o mosaic_uncompressed.nrrd *.nrrd
 ~~~~
-
-References
-----------
-
-1.  [1]   [http://teem.sourceforge.net/nrrd](http://teem.sourceforge.net/nrrd)
