@@ -47,6 +47,7 @@ The NRIMS Analysis Module window contains 7 tabs:
 
 *A screenshot of the OpenMIMS application.*
 
+------
 ### MIMS Data
 
 The **MIMS Data** tab displays a subset of the image’s meta-data including the absolute path of the current image, the number of masses and their AMU values, number of planes in the stack, position, date of image, user name, dwell time, duration, raster size and image size. The **Synchronize Stacks** check box enables updating of all masses simultaneously while scrolling through an image stack. Adjusting the slider (plane selector) at the bottom of any mass automatically selects the same plane for all masses.
@@ -55,6 +56,7 @@ The **MIMS Data** tab displays a subset of the image’s meta-data including the
 
 _The **MIMS Data** tab displays file information and meta data._
 
+------
 ### Process
 
 The **Process** tab allows the user to generate ratio images and HSI maps. Ratio and HSI images are the result of dividing one mass image by another. Masses that have similar masses will automatically show up in list form in the **Process** tab. Others that do not show up by default can be entered manually using the **Add...** button. A ratio image will appear when the user selects one (or more) in the list and clicks **Display Ratio**. When moving the mouse pointer over the ratio image, the status box along the lower border of the NRIMS Analysis Module window displays the raw numerator and denominator counts as well as the ratio value.
@@ -67,6 +69,7 @@ The **Threshold** option sets the minimum number of counts in the numerator and/
 
 _The **Process** tab is used to generate ratio and HSI images._
 
+------
 ### Contrast
 
 The **Contrast** tab allows the user to control the contrast settings, by adjusting the sliders, for any given mass, ratio or sum image (HSI images do not have contrast settings, instead their display parameters are controlled using the **Process** tab). It also displays a histogram of intensity values for any of these types of images. Clicking on an image brings it into focus and the histogram and contrast settings will update to reflect the values of the current image in focus. The histogram and contrast settings will also update by selecting the window in the combobox located at the bottom of the **Contrast** tab. All mass, ratio and sum images should appear in the combobox.
@@ -81,6 +84,7 @@ The user has the additional capability of displaying the image using **Lookup Ta
 
 _The **Contrast** tab controls and displays contrast settings for mass, ratio and sum images._
 
+------
 ### Stack Editing
 
 The **Stack Editing** tab is reserved for functions that relate to the editing and manipulating of mass images. This includes deleting and reinserting planes, applying translation, compressing the image and generating sum images. One important thing to note is that there are two indices for an image, both of which are displayed: **True index** and **Display index**. The True index of a plane in an image never changes, but the Display index depends on what planes have been deleted. For example: entering 1-5 and clicking the **Delete**, then entering 6-10, and clicking Delete will -not- delete the first 10 planes of an image. Doing that is equivalent to entering 1-5, 11-15 and clicking **Delete**. The **Reinsert** button uses the indices of the original data, so entering entering 1-5, 11-15 would reinsert the previously deleted planes.
@@ -95,6 +99,7 @@ Clicking the **Display Action** button opens a Current Action State window, disp
 
 _The **Stack Editing** tab is used for image manipulation._
 
+------
 ### Tomography
 
 The **Tomography** tab allows the user to generate simple line plots or tables of ROI statistics through the stack. Simply select a set of ROIs from the **ROI Manager**, the desired statistics, and the mass, ratio and/or sum images and click **Plot** or **Table**. The **Planes** field allows the user to enter which planes are included in the plot (or table). If this field is left blank, all planes will be included. Checking the **Append** box will append the data to an existing plot or table if one exists, otherwise a new one will be created.
@@ -115,9 +120,10 @@ A line ROI represents a special case because it has no enclosed area, so its val
 
 ![Snapshot LineROI.png](./images/Snapshot_LineROI.png)
 
-![Snapshot ProfilePlot.png](.//Snapshot_ProfilePlot.png)
+![Snapshot ProfilePlot.png](./images/Snapshot_ProfilePlot.png)
 _A mass image with a line ROI and its corresponding Profile Plot._
 
+------
 ### Segmentation
 
 The **Segmentation** tab allows the user to perform an algorithmic segmentation of a MIMS image to automatically generate ROIs for a given image plane. The algorithm used is a support vector machine (SVM) based segmentation that classifies pixels in the image using methods similar to *Fuller et. al.* ^[[1]](#cite_note-1)^. A full description of SVMs is outside the scope of this document but will be detailed in a forthcoming paper. The algorithm can use many values or features to classify a pixel: the value of that pixel in a set of mass or ratio images, the mean and standard deviation in a neighborhood around that pixel, and the gradient around that pixel. Note that the ability to use other features may be added later. To perform a segmentation the user clicks on the **Config** button and is presented with the **SVM configuration GUI**. The **Export** button will export the SVM and data if the SVM has been trained using the libSVM format.
@@ -134,6 +140,7 @@ _SVM configuration GUI._
 
 The SVM must be trained by clicking the **Train** button, located below **Model description** in the **Segmentation** tab. It should be noted that the SVM can be saved either before training (saving all parameter settings and training ROIs) or after training (also saving the trained SVM). The segmentation of the entire image can be performed by clicking Predict and the result of this prediction can be shown by clicking Display. Currently the SVM only segments 2D images. Generating ROIs from the prediction can be done by clicking ROIs which will generate a set of ROIs for each class ignoring groups of pixels of the same class that are below the value in the min area field. An example of a segmentation can be seen in [Appendix C](#Appendices).
 
+------
 ### MIMS Log
 
 The **MIMS Log** tab keeps a record of what the user has done: e.g. deleting planes, translating planes, auto- tracking, etc. Various bits of degub data are also displayed on this tab. This information is not saved and is most likely of little use to most users.
@@ -141,8 +148,8 @@ The **MIMS Log** tab keeps a record of what the user has done: e.g. deleting pla
 ![The MIMS Log tab contains metadata and debug information.](./images/Snapshot_MimsLog.png)
 _The **MIMS Log** tab contains metadata and debug information._
 
-ROI Manager
------------
+------
+###ROI Manager
 
 The ROI Manager (see below) gives the user functionality relating the ROIs in a given image. It is comprised of two lists, one labeled **Groups** and one labeled **Rois**, as well as a panel on the right hand side containing buttons, spinners and checkboxes.
 
@@ -158,8 +165,8 @@ The **Groups** list allows the user to organize ROIs into groups. The user can c
 
 If the user moves an ROI, it will move for all images in the stack unless the **Move All** checkbox is unchecked, in which it will only be moved for the current plane. The user can choose to hide all ROIs by checking the **Hide All** Rois checkbox or just hide the labels by checking the **Hide Labels** checkbox.
 
-Menu Items
-----------
+------
+###Menu Items
 
 This section provides a brief description of features provided in the menu items of the MIMS application.
 
@@ -201,6 +208,7 @@ This section provides a brief description of features provided in the menu items
 
 Additional menu items are located here allowing the user to view or hide individual mass images.
 
+------
 ### Utilities
 
 **Image Notes**
@@ -239,6 +247,7 @@ Additional menu items are located here allowing the user to view or hide individ
 **Composite**
 :   Selecting this menu item will bring up a dialog which allows the user to quickly create a composite image with up to 4 channels. Any mass, sum, or ratio image can be used for the Red, Green, Blue, or Grey channels or a channel may be left blank. Each channel uses a simple color LUT. The min/max values for each LUT are taken from the underlying images. For example if the m26 mass image is used for the Red channel that channel will have the same min/max values. Changing the min/max values (or brightness/contrast) on the Contrast tab for the m26 image will automatically update the Red channel in the composite.
 
+------
 ### Corrections
 
 **Apply dead time correction**
@@ -247,8 +256,8 @@ Additional menu items are located here allowing the user to view or hide individ
 **Apply QSA correction**
 :   Applies a QSA correction to the data. Applying the QSA correction automatically applies a dead correction.
 
-Appendices
-----------
+------
+### Appendices
 
 **Appendix A**
 
