@@ -10,6 +10,7 @@ An example of a mosaic image. (White lines have been added for illustrative purp
 
 Requirements
 ------------
+We now have an install script for Linux and OS X described [here](https://github.com/BWHCNI/workflow/tree/master/mosaic_nrrd). This script **does not** install ruby. Ruby does come installed by default on OS X, but please install it separately if needed.
 
 In order to construct and view mosaic images, the following requirements must be met:
 
