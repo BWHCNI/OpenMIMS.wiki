@@ -1,7 +1,16 @@
 This page contains instructions for installing the OpenMIMS plugin in either
 Fiji (recommended) or ImageJ. **However, we _strongly_ recommend using Fiji.**
 
-Fiji Installation Instructions
+# Fiji Installation Instructions
+------------------------------
+### Linux:
+On linux just run:
+```
+curl https://raw.githubusercontent.com/BWHCNI/OpenMIMS/master/util/getOM.sh | bash
+```
+This will download a copy of Fiji to ~/bin/, update, and add OpenMIMS
+
+### OS X and Windows:
 ------------------------------
 
 1.    If Fiji is not already installed, download from [http://fiji.sc/Downloads](http://fiji.sc/Downloads)
@@ -24,7 +33,7 @@ Name: OpenMIMS      URL: http://nrims.partners.org/OpenMIMS-Fiji/
 
 If you have problems contacting the Fiji update site, you can manually configure proxy settings by going to Edit-\>Options-\>Proxy Settings in the ImageJ menu.
 
-ImageJ Installation Instructions
+# ImageJ Installation Instructions
 --------------------------------
 
 We no longer provide plain jar files to install in ImageJ. Please install [Fiji](http://fiji.sc/).
