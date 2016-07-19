@@ -9,10 +9,8 @@ On linux just run:
 curl https://raw.githubusercontent.com/BWHCNI/OpenMIMS/master/util/getOM.sh | bash
 ```
 This will download a copy of Fiji to ~/bin/, update, and add OpenMIMS
-
-### OS X and Windows:
 ------------------------------
-
+### OS X and Windows:
 1.    If Fiji is not already installed, download from [http://fiji.sc/Downloads](http://fiji.sc/Downloads)
       Otherwise, skip to step 5
 2.    Follow installation instructions for your system
