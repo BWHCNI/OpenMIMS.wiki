@@ -17,10 +17,10 @@ In order to construct and view mosaic images, the following requirements must be
 -   A working version of
     [OpenMIMS](/wiki/index.php/OpenMIMS_Manual "OpenMIMS Manual")
 -   [Unu Commands](/wiki/index.php/Unu_Commands "Unu Commands")
--   [mosaic\_nrrd.rb](https://zoomwhee.mgh.harvard.edu/svn_devel/workflow_scripts/mosaic_nrrd/mosaic_nrrd.rb)
+-   [mosaic\_nrrd.rb](https://github.com/BWHCNI/workflow/tree/master/mosaic_nrrd)
 -   [Ruby](http://www.ruby-lang.org/en/)
 -   The individal images
-    ([test-data](https://zoomwhee.mgh.harvard.edu/svn_devel/workflow_scripts/mosaic_nrrd/test_data/))
+    ([test-data](https://github.com/BWHCNI/workflow/tree/master/mosaic_nrrd/test_data))
 
 The ***unu*** binary should be located somewhere in the users path such that the user can gets the following output when typing ***unu*** at the command line:
 
