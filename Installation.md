@@ -21,8 +21,10 @@ This will download a copy of Fiji to ~/bin/, update, and add OpenMIMS.
 6.    In the Update window, click 'Manage update sites'
 7.    Click 'Add' (not 'Add my site')
 8.    Add one of our update sites: 
-      - Newest possible version: `Name: OpenMIMS  URL: http://nrims.partners.org/OpenMIMS-Fiji/`
-      - Last stable release: `Name: OpenMIMS-stable  URL: http://nrims.partners.org/OpenMIMS-Fiji-stable/`
+      - Newest possible version: 
+```Name: OpenMIMS  URL: http://nrims.partners.org/OpenMIMS-Fiji/```
+      - Last stable release: 
+```Name: OpenMIMS-stable  URL: http://nrims.partners.org/OpenMIMS-Fiji-stable/```
 9.    Make sure OpenMIMS is checked, then click 'Close' (it should run, but may not actually download any files)
 10.   Click 'Advanced mode', select 'View files of the OpenMIMS site'
 11.   You should see the OpenMIMS files listed. Make sure all are selected, click Install, then Apply Changes
