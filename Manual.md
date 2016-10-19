@@ -128,8 +128,8 @@ _A mass image with a line ROI and its corresponding Profile Plot._
 
 The **Segmentation** tab allows the user to perform an algorithmic segmentation of a MIMS image to automatically generate ROIs for a given image plane. The algorithm used is a support vector machine (SVM) based segmentation that classifies pixels in the image using methods similar to *Fuller et. al.* ^[[1]](#cite_note-1)^. A full description of SVMs is outside the scope of this document but will be detailed in a forthcoming paper. The algorithm can use many values or features to classify a pixel: the value of that pixel in a set of mass or ratio images, the mean and standard deviation in a neighborhood around that pixel, and the gradient around that pixel. Note that the ability to use other features may be added later. To perform a segmentation the user clicks on the **Config** button and is presented with the **SVM configuration GUI**. The **Export** button will export the SVM and data if the SVM has been trained using the libSVM format.
 
-![The Segementation tab.](./images/Snapshot_MimsSegmentation.png)
-_*The **Segementation** tab._
+![The Segmentation tab.](./images/Snapshot_MimsSegmentation.png)
+_*The **Segmentation** tab._
 
 Here the user may select which mass and ratio images to use for the segmentation (segmentation can not be performed on Sum images). One can choose whether or not to use the **Neighborhood** parameters (mean and standard deviation) and the **Gradient** as features, as well as the size of the neighborhood radius. Some parameters used by the SVM library (in our case libSVM ^[[2]](#cite_note-2)^ ) can be changed by clicking the **Setup** button, specifically the type of kernel to use and the level of cross validation. We recommend using the radial basis function (RBF) as the kernel. The level of cross validation may be reduced to increase speed at the possible cost of accuracy.
 
@@ -143,7 +143,7 @@ The SVM must be trained by clicking the **Train** button, located below **Model 
 ------
 ### MIMS Log
 
-The **MIMS Log** tab keeps a record of what the user has done: e.g. deleting planes, translating planes, auto- tracking, etc. Various bits of degub data are also displayed on this tab. This information is not saved and is most likely of little use to most users.
+The **MIMS Log** tab keeps a record of what the user has done: e.g. deleting planes, translating planes, auto- tracking, etc. Various bits of debug data are also displayed on this tab. This information is not saved and is most likely of little use to most users.
 
 ![The MIMS Log tab contains metadata and debug information.](./images/Snapshot_MimsLog.png)
 _The **MIMS Log** tab contains metadata and debug information._
@@ -151,19 +151,19 @@ _The **MIMS Log** tab contains metadata and debug information._
 ------
 ###ROI Manager
 
-The ROI Manager (see below) gives the user functionality relating the ROIs in a given image. It is comprised of two lists, one labeled **Groups** and one labeled **Rois**, as well as a panel on the right hand side containing buttons, spinners and checkboxes.
+The ROI Manager (see below) gives the user functionality relating the ROIs in a given image. It is comprised of two lists, one labeled **Groups** and one labeled **ROIs**, as well as a panel on the right hand side containing buttons, spinners and checkboxes.
 
 To create a ROI, first select the type of ROI to draw by clicking one of the corresponding toolbar buttons in ImageJ’s main window (any of the five buttons on the left, i.e Rectangle, Circular, Polygon.. etc, see the top right window in the [OpenMIMS desktop screenshot](#Graphical_Interface)). Then place the mouse over the area and drag the mouse while holding the left mouse button down. When the left mouse button is released, the corresponding ROI will appear in all image windows as well as in the list of ROIs in the ROI manager. Clicking on a previously drawn ROI in **ROI Manager** list will automatically highlight the selected ROI in all mass, ratio, sum and HSI images.
 
 ![Snapshot m26ROIs.png](./images/Snapshot_m26ROIs.png)
 ![Snapshot ROImanager.png](./images/Snapshot_ROImanager.png)
-_A mass image with serveral ROIs and the corresponding ROI Manager._
+_A mass image with several ROIs and the corresponding ROI Manager._
 
-The **Groups** list allows the user to organize ROIs into groups. The user can create new groups, delete existing ones, and assign ROIs into groups. An ROI can only belong to a single group. Clicking on a group will reduce the **Rois** list to only those ROIs belonging to that group. Clicking on the elipses group (**...**) will always show all ROIs.
+The **Groups** list allows the user to organize ROIs into groups. The user can create new groups, delete existing ones, and assign ROIs into groups. An ROI can only belong to a single group. Clicking on a group will reduce the **ROIs** list to only those ROIs belonging to that group. Clicking on the elipses group (**...**) will always show all ROIs.
 
 **Delete** will delete the selected ROIs in the ROI list. If none are selected then it will delete them all, after prompting the user. **Rename** allows the user to rename the ROI from its default name. **Open** will open an ROI file that had been saved from a previous session and overwrites the current list. Save will save a single ROI to a file or a group of them to a .zip file. **Measure** will open a statistics box that will display statistics for all ROIs for the current image. **Deselect** will deselect any ROIs that have been highlighted. The **More\>\>** button offers the user some more complicated features relating to the combining and splitting ROIs. ROIs can be moved on a pixel by pixel basis using the **X Pos.** and **Y Pos.** spinners. ROIs can also be moved by the user by dragging them across the image with the mouse cursor. Adjusting the **Width** and **Height** spinners will adjust those values but only for rectangular and circular ROIs.
 
-If the user moves an ROI, it will move for all images in the stack unless the **Move All** checkbox is unchecked, in which it will only be moved for the current plane. The user can choose to hide all ROIs by checking the **Hide All** Rois checkbox or just hide the labels by checking the **Hide Labels** checkbox.
+If the user moves an ROI, it will move for all images in the stack unless the **Move All** checkbox is unchecked, in which it will only be moved for the current plane. The user can choose to hide all ROIs by checking the **Hide All** ROIs checkbox or just hide the labels by checking the **Hide Labels** checkbox.
 
 ------
 ###Menu Items
@@ -182,7 +182,7 @@ This section provides a brief description of features provided in the menu items
 :   This menu item will save whatever modifications have been made to the original *.im* file (translations, dropped planes, etc.) into a new binary file with a *.nrrd* file extension. The OpenMIMS plugin is capable of reading the both *.im* files and the *.nrrd* files that it generates.
 
 **Save Session**
-:   This menu item is similar to the Save Image menu item however in this case additional files will be created for each ratio, hsi and sum image that is open at the time of saving. These files can be opened individually at a later date so long as the .nrrd file that was created with them is stored in the same directory.
+:   This menu item is similar to the Save Image menu item however in this case additional files will be created for each ratio, HSI and sum image that is open at the time of saving. These files can be opened individually at a later date so long as the .nrrd file that was created with them is stored in the same directory.
 
 **About OpenMIMS**
 :   Displays version and other information related to the OpenMIMS application.
@@ -215,7 +215,7 @@ Additional menu items are located here allowing the user to view or hide individ
 :   Opens up a text area that allows the user to enter notes regarding an image. These notes will be stored with other metadata when saving the file.
 
 **Generate Report**
-:   Opens a dialog box which captures the current image and has a text area that allows the users to enter notes. When the user clicks OK an .rtf formated report is generated. Subsequent images and notes can be appended to the report. This functionality is useful for recording important information while analyzing images.
+:   Opens a dialog box which captures the current image and has a text area that allows the users to enter notes. When the user clicks OK an .rtf formatted report is generated. Subsequent images and notes can be appended to the report. This functionality is useful for recording important information while analyzing images.
 
 **Sum All Open**
 :   Generates a sum image for all open mass and ratio images. It will not generate a sum image for open HSI images. See the [Process](#Process) section to see how to generate sum images for HSI images.
