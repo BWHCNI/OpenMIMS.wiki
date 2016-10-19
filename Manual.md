@@ -167,7 +167,7 @@ If the user moves an ROI, it will move for all images in the stack unless the **
 
 ROIs are automatically saved to a hidden directory (.tmp) on a timed basis.   The timing of the autosave events is set in a field of the Preferences dialog "(ROI Autosave (in sec)".   Another item in the Preferences dialog controls whether or not to present the user with a dialog for controlling the loading of autosaved ROIs when the OpenMIMS application is started.   The users can choose to load the last saved ROI, not load any ROI, or delete all autosaved ROIs.
 
-![Snapshot autloadROIsdialog.png](./images/Snapshot_autloadROIsdialog.png)
+![Snapshot autoloadROIsDialog.png](./images/Snapshot_autoloadROIsDialog.png)
 _The **load ROIs dialog* allows for loading of autosaved ROIs at application startup time._
 
 ------
