@@ -95,6 +95,37 @@ The **Concatenate** button allows another image (or image stack) to be prepended
 
 Clicking the **Display Action** button opens a Current Action State window, displaying the changes of each plane.
 
+Clicking on the **Interleave** button merges planes of data from all series of each mass into a single image stack for each mass.  This is typically used with peak-switched images, in which the mass at one or more detectors is changed from one time series to the next.  For masses that do not change across all series, all planes are present in the final image.   E.g., if there a run with 3 time series, with 10 planes in each, the final image will contain 30 planes, arranged as:  
+-  series 1, plane 1  
+-  series 2, plane 1  
+-  series 3, plane 1  
+-  series 1, plane 2  
+-  series 2, plane 2  
+-  series 3, plane 2  
+      and so on.  
+
+For images whose mass is switched from one series to the next, separate stacks are created from the different masses.   Blank planes are inserted so that the number of planes in these images is the same as the number of planes in the images where peak switching does not occur.  In the above example, if one of the images switches mass after the first series, 2 final 30 plane images would be created.   The first image would contain stacks from the first series, alternating with blank planes:  
+-  series 1, plane 1  
+-  blank plane  
+-  blank plane  
+-  series 2, plane 2  
+-  blank plane  
+-  blank plane  
+-  series 3, plane 3  
+      and so on.  
+
+The second image would contain planes of data from the last two series, interleaved with blank planes:   
+-  blank plane  
+-  series 2, plane 1  
+-  series 3, plane 1    
+-  blank plane   
+-  series 2, plane 2    
+-  series 3, palne 2    
+-  blank plane    
+     and so on.  
+
+
+
 ![The Stack Editing tab is used for image manipulation.](./images/Snapshot_MimsStackEditing.png)
 
 _The **Stack Editing** tab is used for image manipulation._
@@ -165,7 +196,7 @@ The **Groups** list allows the user to organize ROIs into groups. The user can c
 
 If the user moves an ROI, it will move for all images in the stack unless the **Move All** checkbox is unchecked, in which it will only be moved for the current plane. The user can choose to hide all ROIs by checking the **Hide All** ROIs checkbox or just hide the labels by checking the **Hide Labels** checkbox.
 
-ROIs are automatically saved to a hidden directory (.tmp) on a timed basis.   The timing of the autosave events is set in a field of the Preferences dialog "(ROI Autosave (in sec)".  The software saves the last 10 ROI files, which can be reloaded in the ROIManager.
+ROIs are automatically saved to a hidden directory (.tmp) on a timed basis.   The timing of the autosave events is set in a field of the Preferences dialog **ROI Autosave (in sec)**.  The software saves the last 10 ROI files, which can be reloaded in the ROI Manager.
 
 Another item in the Preferences dialog controls whether or not to present the user with a dialog for controlling the loading of autosaved ROIs when the OpenMIMS application is started.   The users can choose to load the last saved ROI, not load any ROI, or delete all autosaved ROIs.
 
