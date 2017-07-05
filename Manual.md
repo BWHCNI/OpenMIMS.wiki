@@ -6,7 +6,7 @@
 
 % Ubuntu does not come with palatino font and installing fonts
 % is apparently harder than getting a PhD so comment out this line
-% if you want this file to work on Ubuntu.
+% if you want this file to work on Ubuntu..
 
 %\usepackage{url, palatino}
 
