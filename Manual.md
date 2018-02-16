@@ -43,7 +43,7 @@ The NRIMS Analysis Module window contains 7 tabs:
 -   **Segmentation:** Perform an algorithmic segmentation of an image.
 -   **MIMS Log:** Displays more header metadata and a record of the user’s actions and debug output.
 
-![A desktop screenshot of the OpenMIMS application.](images/Snapshot_Desktop_3.png)
+![A desktop screenshot of the OpenMIMS application.](images/snapshotDesktop.png)
 
 *A screenshot of the OpenMIMS application.*
 
