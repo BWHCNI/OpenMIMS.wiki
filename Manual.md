@@ -52,7 +52,7 @@ The NRIMS Analysis Module window contains 7 tabs:
 
 The **MIMS Data** tab displays a subset of the image’s meta-data including the absolute path of the current image, the number of masses and their AMU values, number of planes in the stack, position, date of image, user name, dwell time, duration, raster size and image size. The **Synchronize Stacks** check box enables updating of all masses simultaneously while scrolling through an image stack. Adjusting the slider (plane selector) at the bottom of any mass automatically selects the same plane for all masses.
 
-![The MIMS Data tab displays file information and meta data.](images/Snapshot_MimsData.png)
+![The MIMS Data tab displays file information and meta data.](images/snapshotMIMsData.png)
 
 _The **MIMS Data** tab displays file information and meta data._
 
@@ -61,9 +61,9 @@ _The **MIMS Data** tab displays file information and meta data._
 
 The **Process** tab allows the user to generate ratio images and HSI maps. Ratio and HSI images are the result of dividing one mass image by another. Masses that have similar masses will automatically show up in list form in the **Process** tab. Others that do not show up by default can be entered manually using the **Add...** button. A ratio image will appear when the user selects one (or more) in the list and clicks **Display Ratio**. When moving the mouse pointer over the ratio image, the status box along the lower border of the NRIMS Analysis Module window displays the raw numerator and denominator counts as well as the ratio value.
 
-HSI images are similar to ratio images but are different in that they use a combination of the the ratio value of a pixel, the counts of one of the masses for the intensity, and a constant saturation value, to generate pixels in the RGB color space. Clicking the **Display HSI** will make the selected HSI image appear. An example HSI image is provided in [Appendix A](#Appendices). When displaying HSI images, the user has the option of displaying the actual ratio values (multiplied by the **Ratio Scale Factor**) or displaying percent turnover by selecting the **Percent Turnover** radio button. Percent turnover is determined by the naturally occurring ratio of that specific isotopic pair along with the maximum achievable ratio based on the experimental protocol.
+HSI images are similar to ratio images but are different in that they use a combination of the the ratio value of a pixel, the counts of one of the masses for the intensity, and a constant saturation value, to generate pixels in the RGB color space. Clicking the **Display HSI** will make the selected HSI image(s) appear. An example HSI image is provided in [Appendix A](#Appendices). When displaying HSI images, the user has the option of displaying the actual ratio values (multiplied by the **Ratio Scale Factor**) or displaying percent turnover by selecting the **Percent Turnover** radio button. Percent turnover is determined by the naturally occurring ratio of that specific isotopic pair along with the maximum achievable ratio based on the experimental protocol.
 
-The **Threshold** option sets the minimum number of counts in the numerator and/or denominator. Any pixels below that threshold will be ignored and appear black. The **Ratio Range Min** and **Max** values determine the range of the colormap used to display the image. The **RGB Min** and **RGB Max** values determine the intensity scale used in the image. The **Transparency** selects the method for computing the intensity component of the HSI image, and the **Label** option enables a color scale bar to be become visible. Selecting the **Use Sum** radio button will generate a single HSI (or ratio) image representative of the entire stack. Selecting the **Use Window** radio button will use the sum of both masses over a sliding window plus/minus the specified window size. This can be very useful for finding small features in large image stacks that have low counts. Also, a median filter can be applied to a ratio or HSI image by selecting the **Median Filter Ratio** radio button.
+The **Threshold** option sets the minimum number of counts in the numerator and/or denominator. Any pixels below that threshold will be ignored and appear black. The **Ratio Range Min** and **Max** values determine the range of the colormap used to display the image. The **RGB Min** and **RGB Max** values determine the intensity scale used in the image. The **Transparency** selects the method for computing the intensity component of the HSI image, and the **Label** option enables a color scale bar to be become visible. Selecting the **Use Sum** radio button will generate a single HSI (or ratio) image representative of the entire stack. Selecting the **Use Window** radio button will use the sum of both masses over a sliding window with the specified window size. This can be very useful for finding small features in large image stacks that have low counts. Also, a median filter can be applied to a ratio or HSI image by selecting the **Median Filter Ratio** radio button.
 
 ![The Process tab is used to generate ratio and HSI images.](./images/Snapshot_Process.png)
 
@@ -123,8 +123,11 @@ The second image would contain planes of data from the last two series, interlea
 -  series 3, palne 2    
 -  blank plane    
      and so on.  
-
-
+     
+     
+An example of interleaving is shown in the next two figures. In this experiment, two series of images were collected, with 10 planes per image. In the first (Figure 7), masses 25.15, 26.18, 27.22, 31.28, and 32.12 were acquired. After the first series acquisition, the second detector was tuned from mass 26.18 to mass 26.19. With interleaving, all planes for each mass are combined into a single series with 20 planes per image. Separate images are created for mass 26.18 and 26.19, and in order to have 20 images for those peak-switched masses, alternating blank planes were inserted. (Figure 8).
+![Images from 2 series with peak switching of mass 26.18 to mass 26.19  (masses 31.28 and 32.12 not shown)](./images//Snapshot_MimsTomography.png)
+![Images after interleaving ](./images//Snapshot_MimsTomography.png)
 
 ![The Stack Editing tab is used for image manipulation.](./images/Snapshot_MimsStackEditing.png)
 
