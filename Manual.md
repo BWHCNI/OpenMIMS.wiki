@@ -80,7 +80,7 @@ Mass, ratio and sum images can also be set to **Auto Adjus**t meaning that each 
 
 The user has the additional capability of displaying the image using **Lookup Tables** other than the gray table used by default. There are several options for displaying the data and each image can be set independently.
 
-![The Contrast tab controls and displays contrast settings for mass, ratio and sum images.](./images/Snapshot_MimsContrast.png)
+![The Contrast tab controls and displays contrast settings for mass, ratio and sum images.](./images/snapshotMimsContrast.png)
 
 _The **Contrast** tab controls and displays contrast settings for mass, ratio and sum images._
 
