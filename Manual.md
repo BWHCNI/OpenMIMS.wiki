@@ -128,15 +128,15 @@ The second image would contain planes of data from the last two series, interlea
 An example of interleaving is shown in the next two figures. In this experiment, two series of images were collected, with 10 planes per image. In the first figure, masses 25.15, 26.18, 27.22, 31.28, and 32.12 were acquired. After the first series acquisition, the second detector was tuned from mass 26.18 to mass 26.19. With interleaving, all planes for each mass are combined into a single series with 20 planes per image. Separate images are created for mass 26.18 and 26.19, and in order to have 20 images for those peak-switched masses, alternating blank planes were inserted. (second figure).
 ![Images from 2 series with peak switching of mass 26.18 to mass 26.19  (masses 31.28 and 32.12 not shown)](./images//snapshotPeakSwitch1.png)
 
-_The **Images from 2 series with peak switching of mass 26.18 to mass 26.19  (masses 31.28 and 32.12 not shown)_
+_The Images from 2 series with peak switching of mass 26.18 to mass 26.19  (masses 31.28 and 32.12 not shown)_
 
 ![Images after interleaving ](./images//snapshotPeakSwitch2.png)
 
-_The **Images after interleaving._
+_The Images after interleaving._
 
 
 
-![The Stack Editing tab is used for image manipulation.](./images/Snapshot_MimsStackEditing.png)
+![The Stack Editing tab is used for image manipulation.](./images/snapshotMimsStackEditing.png)
 
 _The **Stack Editing** tab is used for image manipulation._
 
