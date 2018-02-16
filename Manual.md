@@ -65,7 +65,7 @@ HSI images are similar to ratio images but are different in that they use a comb
 
 The **Threshold** option sets the minimum number of counts in the numerator and/or denominator. Any pixels below that threshold will be ignored and appear black. The **Ratio Range Min** and **Max** values determine the range of the colormap used to display the image. The **RGB Min** and **RGB Max** values determine the intensity scale used in the image. The **Transparency** selects the method for computing the intensity component of the HSI image, and the **Label** option enables a color scale bar to be become visible. Selecting the **Use Sum** radio button will generate a single HSI (or ratio) image representative of the entire stack. Selecting the **Use Window** radio button will use the sum of both masses over a sliding window with the specified window size. This can be very useful for finding small features in large image stacks that have low counts. Also, a median filter can be applied to a ratio or HSI image by selecting the **Median Filter Ratio** radio button.
 
-![The Process tab is used to generate ratio and HSI images.](./images/Snapshot_Process.png)
+![The Process tab is used to generate ratio and HSI images.](./images/snapshotProcess.png)
 
 _The **Process** tab is used to generate ratio and HSI images._
 
