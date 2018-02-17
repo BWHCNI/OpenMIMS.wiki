@@ -162,10 +162,11 @@ The right side of the tab includes a histogram that displays the intensity value
 
 A line ROI represents a special case because it has no enclosed area, so its values will not be represented in the histogram. Instead, the user can select the **Dynamic Profile** button to generate a profile plot of the pixels which the line intersects. An example of a mass image with a line ROI and its profile plot is provided below.
 
-![snapshotLineROI.png](./images/snapshotLineROI.png)
+![snapShotLineROI.png](./images/snapShotLineROI.png)
+_A mass image with a line ROI._
 
 ![snapshotProfilePlot.png](./images/snapshotProfilePlot.png)
-_A mass image with a line ROI and its corresponding Profile Plot._
+_A line ROI Profile Plot._
 
 ------
 ### ROI Manager
