@@ -132,11 +132,11 @@ The second image would contain planes of data from the last two series, interlea
      
      
 An example of interleaving is shown in the next two figures. In this experiment, two series of images were collected, with 10 planes per image. In the first figure, masses 25.15, 26.18, 27.22, 31.28, and 32.12 were acquired. After the first series acquisition, the second detector was tuned from mass 26.18 to mass 26.19. With interleaving, all planes for each mass are combined into a single series with 20 planes per image. Separate images are created for mass 26.18 and 26.19, and in order to have 20 images for those peak-switched masses, alternating blank planes were inserted. (second figure).
-![Images from 2 series with peak switching of mass 26.18 to mass 26.19  (masses 31.28 and 32.12 not shown)](./images//snapshotPeakSwitch1.png)
+![Images from 2 series with peak switching of mass 26.18 to mass 26.19  (masses 31.28 and 32.12 not shown)](./images/snapshotPeakSwitch1.png)
 
 _The Images from 2 series with peak switching of mass 26.18 to mass 26.19  (masses 31.28 and 32.12 not shown)_
 
-![Images after interleaving ](./images//snapshotPeakSwitch2.png)
+![Images after interleaving ](./images/snapshotPeakSwitch2.png)
 
 _The Images after interleaving._
 
@@ -147,11 +147,12 @@ _The Images after interleaving._
 
 The **Tomography** tab allows the user to generate simple line plots or tables of ROI statistics through the stack. Simply select a set of ROIs from the **ROI Manager**, the desired statistics, and the mass, ratio and/or sum images and click **Plot** or **Table**. The **Planes** field allows the user to enter which planes are included in the plot (or table). If this field is left blank, all planes will be included. Checking the **Append** box will append the data to an existing plot or table if one exists, otherwise a new one will be created.
 
-![The Tomography tab is used to generate plots and tables of ROI statistics.](./images//snapshotMimsTomography.png)
+![The Tomography tab is used to generate plots and tables of ROI statistics.](./images/snapshotMimsTomography.png)
 
 _The **Tomography** tab is used to generate plots and tables of ROI statistics._
 
-[![An example plot of the mean and stdev statistics for two different masses.] (./images/snapshotTomographyPlot.png)
+
+![An example plot of the mean and stdev statistics for two different masses.](./images/snapshotTomographyPlot.png)
 
 _An example plot of the *mean* and *stdev* statistics for two different masses._
 
@@ -165,6 +166,47 @@ A line ROI represents a special case because it has no enclosed area, so its val
 
 ![snapshotProfilePlot.png](./images/snapshotProfilePlot.png)
 _A mass image with a line ROI and its corresponding Profile Plot._
+
+------
+### ROI Manager
+
+The ROI Manager (see below) gives the user functionality relating the ROIs in a given image. It is comprised of two lists, one labeled **Groups** and one labeled **ROIs**, as well as a panel on the right hand side containing buttons, spinners and checkboxes.
+
+![snapshotROImanager.png](./images/snapshotROImanager.png)
+_A mass image with several ROIs and the corresponding ROI Manager._
+
+![snapshotM26ROIs.png](./images/snapshotM26ROIs.png)
+_Mass image with ROIs, <sup>12</sup>C<sup>14N</sup>_
+
+To create a ROI, first select the type of ROI to draw by clicking one of the corresponding toolbar buttons in ImageJ’s main window (any of the five buttons on the left, i.e Rectangle, Circular, Polygon.. etc, see the top right window in the [OpenMIMS desktop screenshot](#Graphical_Interface)). Then place the mouse over the area and drag the mouse while holding the left mouse button down. When the left mouse button is released, the corresponding ROI will appear in all image windows as well as in the list of ROIs in the ROI manager. Clicking on a previously drawn ROI in **ROI Manager** list will automatically highlight the selected ROI in all mass, ratio, sum and HSI images.
+
+The **Groups** list allows the user to organize ROIs into groups. The user can create new groups, delete existing ones, and assign ROIs into groups. An ROI can only belong to a single group. Clicking on a group will reduce the **ROIs** list to only those ROIs belonging to that group. Clicking on the elipses group (**...**) will always show all ROIs.
+
+To create a new group, right click anywhere in the **Groups** list and select **New group** from the resulting popup menu. In the subsequent dialog (Figure 13), one can create one or more new groups, and designate the groups as segmentation training groups, if the groups will be used in segmentation.
+
+![snapshotNewGroup.png](./images/snapshotNewGroup.png)
+_The new ROI groups dialog._
+
+When an ROI is created, it is placed in the currently-highlighted group. If more than one group is highlighted, the new ROI is placed in the default group.
+
+
+There are 3 types of groups. **Normal**, **Segmentation Training**, and **Segmentation Result**. The **Highlight group type** combobox at the top of the ROI manager window can be used to highlight groups of a specific type. You can right-click on on selected ROIs and assign or deassign them to different groups and/or tags.
+
+When any changes are made in the **ROI Manager**, such as creation of new ROIs, groups, or tags, as well as deletion of any of these items, ROI autosave is activated. After a time interval that you can change in the **Preferences dialog**, OpenMIMS saves the current ROIs in a hidden subdirectory (.tmp) of the directory from which the .im or .nrrd files was opened. For any given .im or .nrrd file, only the last 10 ROI files are kept. At the bottom of the **ROI Manager** window, the remaining time before the next autosave is displayed if any edits have been done. Right-clicking on this timer text brings up a dialog from which you can cancel the autosave countdown. When an autosave event occurs, the time at which the autosave occurred is displayed. You can also force an autosave event by right-clicking on the Last ROI autosave text, and this can be done even before the first display of the autosave time. Autosave can be effectively disabled by setting the time interval in the **Preferences** to a large number, such as 999,999. Changes to this time interval do not take effect until the next launch of OpenMIMS.
+
+
+**Delete** will delete the selected ROIs in the ROI list. If none are selected then it will delete them all, after prompting the user. **Rename** allows the user to rename the ROI from its default name. **Open** will open an ROI file that had been saved from a previous session and overwrites the current list. Save will save a single ROI to a file or a group of them to a .zip file. **Measure** will open a statistics box that will display statistics for all ROIs for the current image. **Deselect** will deselect any ROIs that have been highlighted. The **More\>\>** button offers the user some more complicated features relating to the combining and splitting ROIs. ROIs can be moved on a pixel by pixel basis using the **X Pos.** and **Y Pos.** spinners. ROIs can also be moved by the user by dragging them across the image with the mouse cursor. Adjusting the **Width** and **Height** spinners will adjust those values but only for rectangular and circular ROIs.
+
+If the user moves an ROI, it will move for all images in the stack unless the **Move All** checkbox is unchecked, in which it will only be moved for the current plane. The user can choose to hide all ROIs by checking the **Hide All** ROIs checkbox or just hide the labels by checking the **Hide Labels** checkbox.
+
+
+Another item in the Preferences dialog controls whether or not to present the user with a dialog for controlling the loading of autosaved ROIs when the OpenMIMS application is started.   The users can choose to load the last saved ROI, not load any ROI, or delete all autosaved ROIs.
+
+![Snapshot autoloadROIsDialog.png](./images/Snapshot_autoloadROIsDialog.png)
+_The load ROIs dialog allows for loading of autosaved ROIs at application startup time._
+
+![Snapshot m26ROIs.png](./images/Snapshot_m26ROIs.png)
+
 
 ------
 ### Segmentation
@@ -192,31 +234,7 @@ The **MIMS Log** tab keeps a record of what the user has done: e.g. deleting pla
 _The **MIMS Log** tab contains metadata and debug information._
 
 ------
-###ROI Manager
-
-The ROI Manager (see below) gives the user functionality relating the ROIs in a given image. It is comprised of two lists, one labeled **Groups** and one labeled **ROIs**, as well as a panel on the right hand side containing buttons, spinners and checkboxes.
-
-To create a ROI, first select the type of ROI to draw by clicking one of the corresponding toolbar buttons in ImageJ’s main window (any of the five buttons on the left, i.e Rectangle, Circular, Polygon.. etc, see the top right window in the [OpenMIMS desktop screenshot](#Graphical_Interface)). Then place the mouse over the area and drag the mouse while holding the left mouse button down. When the left mouse button is released, the corresponding ROI will appear in all image windows as well as in the list of ROIs in the ROI manager. Clicking on a previously drawn ROI in **ROI Manager** list will automatically highlight the selected ROI in all mass, ratio, sum and HSI images.
-
-![Snapshot m26ROIs.png](./images/Snapshot_m26ROIs.png)
-![Snapshot ROImanager.png](./images/Snapshot_ROImanager.png)
-_A mass image with several ROIs and the corresponding ROI Manager._
-
-The **Groups** list allows the user to organize ROIs into groups. The user can create new groups, delete existing ones, and assign ROIs into groups. An ROI can only belong to a single group. Clicking on a group will reduce the **ROIs** list to only those ROIs belonging to that group. Clicking on the elipses group (**...**) will always show all ROIs.
-
-**Delete** will delete the selected ROIs in the ROI list. If none are selected then it will delete them all, after prompting the user. **Rename** allows the user to rename the ROI from its default name. **Open** will open an ROI file that had been saved from a previous session and overwrites the current list. Save will save a single ROI to a file or a group of them to a .zip file. **Measure** will open a statistics box that will display statistics for all ROIs for the current image. **Deselect** will deselect any ROIs that have been highlighted. The **More\>\>** button offers the user some more complicated features relating to the combining and splitting ROIs. ROIs can be moved on a pixel by pixel basis using the **X Pos.** and **Y Pos.** spinners. ROIs can also be moved by the user by dragging them across the image with the mouse cursor. Adjusting the **Width** and **Height** spinners will adjust those values but only for rectangular and circular ROIs.
-
-If the user moves an ROI, it will move for all images in the stack unless the **Move All** checkbox is unchecked, in which it will only be moved for the current plane. The user can choose to hide all ROIs by checking the **Hide All** ROIs checkbox or just hide the labels by checking the **Hide Labels** checkbox.
-
-ROIs are automatically saved to a hidden directory (.tmp) on a timed basis.   The timing of the autosave events is set in a field of the Preferences dialog **ROI Autosave (in sec)**.  The software saves the last 10 ROI files, which can be reloaded in the ROI Manager.
-
-Another item in the Preferences dialog controls whether or not to present the user with a dialog for controlling the loading of autosaved ROIs when the OpenMIMS application is started.   The users can choose to load the last saved ROI, not load any ROI, or delete all autosaved ROIs.
-
-![Snapshot autoloadROIsDialog.png](./images/Snapshot_autoloadROIsDialog.png)
-_The load ROIs dialog allows for loading of autosaved ROIs at application startup time._
-
-------
-###Menu Items
+### Menu Items
 
 This section provides a brief description of features provided in the menu items of the MIMS application.
 
