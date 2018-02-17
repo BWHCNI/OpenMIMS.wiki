@@ -89,6 +89,12 @@ _The **Contrast** tab controls and displays contrast settings for mass, ratio an
 
 The **Stack Editing** tab is reserved for functions that relate to the editing and manipulating of mass images. This includes deleting and reinserting planes, applying translation, compressing the image and generating sum images. One important thing to note is that there are two indices for an image, both of which are displayed: **True index** and **Display index**. The True index of a plane in an image never changes, but the Display index depends on what planes have been deleted. For example: entering 1-5 and clicking the **Delete**, then entering 6-10, and clicking Delete will -not- delete the first 10 planes of an image. Doing that is equivalent to entering 1-5, 11-15 and clicking **Delete**. The **Reinsert** button uses the indices of the original data, so entering entering 1-5, 11-15 would reinsert the previously deleted planes.
 
+
+![The Stack Editing tab is used for image manipulation.](./images/snapshotMimsStackEditing.png)
+
+_The **Stack Editing** tab is used for image manipulation._
+
+
 A plane that is currently displayed can be translated using the **Translate X** or **Translate Y** spinners, or by entering a value in those text fields. The image can also be registered automatically by clicking on a specific mass to use and then clicking the **Autotrack** button. This will call the autotrack algorithm which will automatically attempt to determine the best per image translations for a best fit alignment throughout the stack. Clicking this button will open the AutoTrack Manager, which will allow the user to set a number of parameters including Autotrack all images, Autotrack subset of images, Use subregion (ROI), Normalize tracking image, Equalize tracking image, Medianize tracking image, and Show temp image. Clicking **Untrack** will reset all translations to zero.
 
 The **Concatenate** button allows another image (or image stack) to be prepended or appended to the current image set. The **Sum** button will generate a sum image from whichever mass image or ratio image was most recently clicked. If the field is blank the entire image is summed, or a range of planes can be entered in the textfield (e.g. 1-20). The **Compress** button compresses the images into blocks of the size entered in the text field. Entering a value of 4 in the field will sum the pixel values in blocks of 4 planes, resulting in a stack of images 1/4 the original size. Any remaining planes at the end of the stack are summed together into a single block. The **Uncompress** button undoes the compression and restores the image to its original state - minus any translations applied and planes deleted.
@@ -136,10 +142,6 @@ _The Images after interleaving._
 
 
 
-![The Stack Editing tab is used for image manipulation.](./images/snapshotMimsStackEditing.png)
-
-_The **Stack Editing** tab is used for image manipulation._
-
 ------
 ### Tomography
 
@@ -149,7 +151,7 @@ The **Tomography** tab allows the user to generate simple line plots or tables o
 
 _The **Tomography** tab is used to generate plots and tables of ROI statistics._
 
-[![An example plot of the mean and stdev statistics for two different masses.] (./images/Snapshot_TomographyPlot2.png)
+[![An example plot of the mean and stdev statistics for two different masses.] (./images/snapshotTomographyPlot.png)
 
 _An example plot of the *mean* and *stdev* statistics for two different masses._
 
@@ -159,9 +161,9 @@ The right side of the tab includes a histogram that displays the intensity value
 
 A line ROI represents a special case because it has no enclosed area, so its values will not be represented in the histogram. Instead, the user can select the **Dynamic Profile** button to generate a profile plot of the pixels which the line intersects. An example of a mass image with a line ROI and its profile plot is provided below.
 
-![Snapshot LineROI.png](./images/Snapshot_LineROI.png)
+![snapshotLineROI.png](./images/snapshotLineROI.png)
 
-![Snapshot ProfilePlot.png](./images/Snapshot_ProfilePlot.png)
+![snapshotProfilePlot.png](./images/snapshotProfilePlot.png)
 _A mass image with a line ROI and its corresponding Profile Plot._
 
 ------
