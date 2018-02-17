@@ -174,10 +174,10 @@ _A line ROI Profile Plot._
 The ROI Manager (see below) gives the user functionality relating the ROIs in a given image. It is comprised of two lists, one labeled **Groups** and one labeled **ROIs**, as well as a panel on the right hand side containing buttons, spinners and checkboxes.
 
 ![snapshotROImanager.png](./images/snapshotROImanager.png)
-_A mass image with several ROIs and the corresponding ROI Manager._
+_The ROI Manager window with several groups and ROIs, visible in the next figure._
 
 ![snapshotM26ROIs.png](./images/snapshotM26ROIs.png)
-_Mass image with ROIs, <sup>12</sup>C<sup>14N</sup>_
+_Mass image with ROIs, <sup>12</sup>C<sup>14</sup>N_
 
 To create a ROI, first select the type of ROI to draw by clicking one of the corresponding toolbar buttons in ImageJ’s main window (any of the five buttons on the left, i.e Rectangle, Circular, Polygon.. etc, see the top right window in the [OpenMIMS desktop screenshot](#Graphical_Interface)). Then place the mouse over the area and drag the mouse while holding the left mouse button down. When the left mouse button is released, the corresponding ROI will appear in all image windows as well as in the list of ROIs in the ROI manager. Clicking on a previously drawn ROI in **ROI Manager** list will automatically highlight the selected ROI in all mass, ratio, sum and HSI images.
 
@@ -214,15 +214,20 @@ _The load ROIs dialog allows for loading of autosaved ROIs at application startu
 
 The **Segmentation** tab allows the user to perform an algorithmic segmentation of a MIMS image to automatically generate ROIs for a given image plane. The algorithm used is a support vector machine (SVM) based segmentation that classifies pixels in the image using methods similar to *Fuller et. al.* ^[[1]](#cite_note-1)^. A full description of SVMs is outside the scope of this document but will be detailed in a forthcoming paper. The algorithm can use many values or features to classify a pixel: the value of that pixel in a set of mass or ratio images, the mean and standard deviation in a neighborhood around that pixel, and the gradient around that pixel. Note that the ability to use other features may be added later. To perform a segmentation the user clicks on the **Config** button and is presented with the **SVM configuration GUI**. The **Export** button will export the SVM and data if the SVM has been trained using the libSVM format.
 
-![The Segmentation tab.](./images/Snapshot_MimsSegmentation.png)
+![The Segmentation tab.](./images/snapshotMimsSegmentation.png)
 _*The **Segmentation** tab._
+
+
+In the **Model Configuration dialog**, the user may select which mass and ratio images to use for the segmentation (segmentation can not be performed on Sum images). One can choose whether or not to use the **Neighborhood** parameters (mean and standard deviation) and the **Gradient** as features, as well as the size of the neighborhood radius. Some parameters used by the SVM library (in our case libSVM [3]) by clicking the **Setup** button, specifically the type of kernel to use and the level of cross validation. We recommend using the radial basis function (RBF) as the kernel. The level of cross validation may be reduced to increase speed at the possible cost of accuracy.
+
+![SVM configuration GUI.](./images/snapshotSegModelConfig.png)
+_SVM configuration GUI._
 
 Here the user may select which mass and ratio images to use for the segmentation (segmentation can not be performed on Sum images). One can choose whether or not to use the **Neighborhood** parameters (mean and standard deviation) and the **Gradient** as features, as well as the size of the neighborhood radius. Some parameters used by the SVM library (in our case libSVM ^[[2]](#cite_note-2)^ ) can be changed by clicking the **Setup** button, specifically the type of kernel to use and the level of cross validation. We recommend using the radial basis function (RBF) as the kernel. The level of cross validation may be reduced to increase speed at the possible cost of accuracy.
 
 To train the SVM the user needs to choose at least several ROIs that represent a given class of pixels. First a class is added to the **Class Manager** by clicking the **Add** button. Then the representative ROIs are drawn. Then the **Sync** button is clicked to sync the ROIs in the **ROI Manger** to the class in the **Class Manager**. Finally the users clicks the **Ok** button to complete the SVM configuration.
 
-![SVM configuration GUI.](./images/Snapshot_Model_Config.png)
-_SVM configuration GUI._
+
 
 The SVM must be trained by clicking the **Train** button, located below **Model description** in the **Segmentation** tab. It should be noted that the SVM can be saved either before training (saving all parameter settings and training ROIs) or after training (also saving the trained SVM). The segmentation of the entire image can be performed by clicking Predict and the result of this prediction can be shown by clicking Display. Currently the SVM only segments 2D images. Generating ROIs from the prediction can be done by clicking ROIs which will generate a set of ROIs for each class ignoring groups of pixels of the same class that are below the value in the min area field. An example of a segmentation can be seen in [Appendix C](#Appendices).
 
