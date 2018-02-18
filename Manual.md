@@ -388,7 +388,7 @@ Additional menu items are located here allowing the user to view or hide individ
 
 **Appendix A**
 
-![An example of an HSI image.](./images/Snapshot_HSIimage.png)
+![An example of an HSI image.](./images/snapshot_HSI-image.png)
 *An example of an HSI image.*
 
 **Appendix B**
