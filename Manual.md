@@ -254,7 +254,7 @@ IMPORTANT: these ROI’s must be placed in the same order and desired location a
 
 The **MIMS Log** tab keeps a record of what the user has done: e.g. deleting planes, translating planes, auto- tracking, etc. Various bits of debug data are also displayed on this tab. This information is not saved and is most likely of little use to most users.
 
-![The MIMS Log tab contains metadata and debug information.](./images/snapshotMIMSLog.png)
+![The MIMS Log tab contains metadata and debug information.](./images/snapshotMIMSlog.png)
 _The **MIMS Log** tab contains metadata and debug information._
 
 ------
