@@ -396,7 +396,7 @@ Additional menu items are located here allowing the user to view or hide individ
 
 **Appendix B**
 
-![Sample output table showing mean and standard deviation for a 40 plane image file with three ROIs.](./images/571px-Snapshot_Table.png)](/wiki/index.php/File:Snapshot_Table.png)
+![Sample output table showing mean and standard deviation for a 40 plane image file with three ROIs.](./images/571px-Snapshot_Table.png)
 *Sample output table showing mean and standard deviation for a 40 plane image file with three ROIs.*
 
 **Appendix C**
