@@ -283,7 +283,7 @@ This section provides a brief description of features provided in the menu items
 :   Display the Files Manager dialog, which shows the currently-open image file, a combobox with a list of previously opened files, and radio buttons that allow the reloading of a previously opened file with its file settings, the current file settings, or the default file settings.
 
 ![Files Manager dialog.](./images/snapshotFilesManager.png)
-_The The Files Manager dialog._
+_The Files Manager dialog._
 
 **Exit**
 :   Exits the application. ImageJ stays open as well as all opened images.
