@@ -3,15 +3,8 @@ Fiji (recommended) or ImageJ. **However, we _strongly_ recommend using Fiji.**
 
 # Fiji Installation Instructions
 ------------------------------
-### Linux:
-On linux just run:
-```
-curl https://raw.githubusercontent.com/BWHCNI/OpenMIMS/master/util/getOM.sh | bash
-```
-This will download a copy of Fiji to ~/bin/, update, and add OpenMIMS.
 
-------------------------------
-### OS X and Windows:
+### OS X and Windows, and Linux:
 1.    If Fiji is not already installed, download from
       [https://imagej.net/Fiji/Downloads]
       Otherwise, skip to step 3
