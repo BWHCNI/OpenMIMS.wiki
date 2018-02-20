@@ -12,26 +12,24 @@ This will download a copy of Fiji to ~/bin/, update, and add OpenMIMS.
 
 ------------------------------
 ### OS X and Windows:
-1.    If Fiji is not already installed, download from [http://fiji.sc/Downloads](http://fiji.sc/Downloads)
-      Otherwise, skip to step 5
+1.    If Fiji is not already installed, download from
+      [https://imagej.net/Fiji/Downloads]
+      Otherwise, skip to step 3
 2.    Follow installation instructions for your system
 3.    Start Fiji (on Linux or Windows, look inside the Fiji.app folder and run ImageJ-\<systemtype\>)
 4.    Fiji will probably ask to update; let it run, and restart if prompted
 5.    Reopen Fiji, choose Update Fiji from the Help menu
 6.    In the Update window, click 'Manage update sites'
-7.    Click 'Add' (not 'Add my site')
-8.    Add one of our update sites: 
-      - Newest possible version: 
-```Name: OpenMIMS  URL: http://nrims.partners.org/OpenMIMS-Fiji/```
-      - Last stable release: 
-```Name: OpenMIMS-stable  URL: http://nrims.partners.org/OpenMIMS-Fiji-stable/```
-9.    Make sure OpenMIMS is checked, then click 'Close' (it should run, but may not actually download any files)
-10.   Click 'Advanced mode', select 'View files of the OpenMIMS site'
-11.   You should see the OpenMIMS files listed. Make sure all are selected, click Install, then Apply Changes
+7.    Scroll down to the OpenMIMS entry and click on the checkbox next to it, 
+      then click on the “Close” button.  You show see a list of the jar files 
+      that comprise OpenMIMS.   Click on the “Apply changes” button, followed 
+      by the Apply Changes button
+8.    When it finishes installing the various OpenMIMS components, restart Fiji,
+      which will now have “Open MIMS Image” on the list of Plugins.
 
-If you have problems contacting the Fiji update site, you can manually configure proxy settings by going to Edit-\>Options-\>Proxy Settings in the ImageJ menu.
 
 # ImageJ Installation Instructions
 --------------------------------
 
-We no longer provide plain jar files to install in ImageJ. Please install [Fiji](http://fiji.sc/).
+We no longer provide plain jar files to install in ImageJ. Please install
+ [Fiji](http://fiji.sc/).
